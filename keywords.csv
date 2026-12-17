@@ -12,8 +12,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'lava volcano',en,Hazard,#4287f5,#638ed4,2,0.0344052392477203
 'volcano flights',en,Impacts,#a89216,#89801d,1,0.0306183793639999
 'volcano tectonic',en,Causes,#679e2c,#477515,1,0.027852061886785
-'volcano damage',en,Impacts,#a89216,#87830f,2,0.025553967362428
 'volcano rescue',en,Mitigation,#9e3215,#d64118,2,0.0240518671185132
+'volcano damage',en,Impacts,#a89216,#87830f,2,0.0230715022580638
 'volcano victims',en,Impacts,#a89216,#87830f,1,0.0219973301534454
 'volcano solidarity',en,Mitigation,#9e3215,#802d16,1,0.0191843494332537
-'volcano cleanup',en,Mitigation,#9e3215,#9e3215,1,0.0052891965639093545
+'volcano cleanup',en,Mitigation,#9e3215,#9e3215,1,0.0052891965639093
